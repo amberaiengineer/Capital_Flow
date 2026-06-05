@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and fill in values.
+google_cloud_project   = "YOUR_GCP_PROJECT_ID"
+google_cloud_location  = "us-central1"
+app_env                = "staging"
+iap_allowed_user_email = "user:you@example.com"
+enable_iap             = false
+create_storage_buckets = true

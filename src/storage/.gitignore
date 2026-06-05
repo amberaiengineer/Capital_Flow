@@ -1,0 +1,4 @@
+# Runtime artifacts (panel CSV may be large — commit a copy or bootstrap)
+output/
+*.csv
+!data/.gitkeep

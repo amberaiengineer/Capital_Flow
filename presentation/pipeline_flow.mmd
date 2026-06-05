@@ -1,0 +1,9 @@
+flowchart TD
+  Data["DataAgent\nload panel + features"] --> Opt["OptimizationAgent\nGA weights"]
+  Opt --> Eval["EvaluationAgent\nbacktest"]
+  Eval --> Forecast{"run_forecast?"}
+  Forecast -->|yes| FA["ForecastAgent"]
+  Forecast -->|no| Explain["ExplainAgent"]
+  FA --> TimesFM["TimesFMService\ngoogle/timesfm-2.5-200m"]
+  TimesFM --> Explain
+  Explain --> Out["investment_report.md\npipeline_summary.json"]

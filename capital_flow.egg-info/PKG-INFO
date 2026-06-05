@@ -1,0 +1,104 @@
+Metadata-Version: 2.4
+Name: capital-flow
+Version: 0.1.0
+Summary: Modular pipeline: Data → Optimize → Evaluate → (optional) Forecast → Explain
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: pandas>=2.0
+Requires-Dist: numpy>=1.24
+Requires-Dist: yfinance>=0.2
+Requires-Dist: fastapi>=0.100
+Requires-Dist: uvicorn>=0.23
+Requires-Dist: python-dotenv>=1.0
+Provides-Extra: forecast
+Requires-Dist: torch>=2.0; extra == "forecast"
+Requires-Dist: timesfm @ git+https://github.com/google-research/timesfm.git ; extra == "forecast"
+Provides-Extra: pdf
+Requires-Dist: reportlab>=4.0; extra == "pdf"
+
+# Capital Flow
+
+Modular pipeline: **Data → Optimize → Evaluate → (optional) Forecast → Explain**
+
+Default universe: **AAPL, META, GOOGL, NVDA, MSFT**
+
+Forecast horizon: **13 weeks** (~65 trading days)
+
+## Architecture
+
+<p align="center">
+  <img src="./presentation/pipeline_flow.png" alt="Pipeline flow" width="472" />
+</p>
+
+
+## Layout
+
+```
+.
+├── deployment/     # Docker, Cloud Build, Terraform
+├── UI/             # React dashboard (Vite)
+└── src/
+    ├── agents/
+    ├── api/        # FastAPI + dashboard endpoints
+    ├── cli/        # run, bootstrap, compare
+    ├── storage/    # data, simulations, output (runtime)
+    └── …
+```
+
+## Setup
+
+From the project root (`Capital_Flow/`):
+
+```bash
+# Core pipeline (Python 3.10+; 3.11 recommended for TimesFM)
+python3.11 -m venv .venv   # or: brew install python@3.11
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m src.cli.bootstrap    # downloads 5-ticker panel
+python -m src.cli.ingest_news  # AAPL META GOOGL NVDA MSFT monthly sentiment (2y; needs Alpha Vantage key)
+
+Alpha Vantage free tier allows **25 API calls/day** (~1 ticker/monthly history per day). Re-run daily until all tickers show 24/24 months cached. Use `--export-only` to rebuild CSVs from cache without API calls.
+```
+
+If `source .venv/bin/activate` fails, use the venv binaries directly:
+
+```bash
+python3.11 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+```
+
+### Optional: TimesFM forecast (`--with-forecast`)
+
+Requires **Python 3.10+** and extra packages (~800 MB model download on first run):
+
+```bash
+source .venv/bin/activate
+python -m pip install -r requirements-forecast.txt
+python -m src.cli.run --with-forecast
+```
+
+Without these extras, the pipeline still runs — omit `--with-forecast` and use pre-exported simulation CSVs for dashboard charts.
+
+## Run
+
+```bash
+python -m src.cli.run
+python -m src.cli.run --with-forecast   # optional TimesFM step (slow)
+python -m src.cli.compare --tickers AAPL --horizons-weeks 13
+```
+
+Outputs: `src/storage/output/`
+
+The pipeline optimizes portfolio weights from historical closes (with volatility-aware blending from engineered features), backtests them, then optionally runs TimesFM forecasts before generating the explanation report.
+
+## Dashboard UI
+
+```bash
+cd UI && npm install   # first time only
+cd ..
+npm run dev            # API :8080 + UI :5173 — stops when terminal or last tab closes
+```
+
+Open [http://localhost:5173](http://localhost:5173)
+
+To free ports manually: `npm run stop`

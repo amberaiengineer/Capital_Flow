@@ -1,0 +1,4 @@
+# Dependencies are defined in pyproject.toml. Use uv:
+#   uv sync                  # core + dev
+#   uv sync --extra forecast # + TimesFM
+#   uv sync --all-extras     # everything

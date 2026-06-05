@@ -1,0 +1,13 @@
+pandas>=2.0
+numpy>=1.24
+yfinance>=0.2
+fastapi>=0.100
+uvicorn>=0.23
+python-dotenv>=1.0
+
+[forecast]
+torch>=2.0
+timesfm @ git+https://github.com/google-research/timesfm.git
+
+[pdf]
+reportlab>=4.0

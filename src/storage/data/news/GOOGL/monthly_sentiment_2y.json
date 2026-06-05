@@ -1,0 +1,270 @@
+{
+  "ticker": "GOOGL",
+  "years": 2.0,
+  "monthly": [
+    {
+      "month": "2024-06",
+      "article_count": 45,
+      "bullish_count": 39,
+      "bearish_count": 6,
+      "neutral_count": 0,
+      "avg_sentiment_score": 0.1795,
+      "net_sentiment": "bullish",
+      "bullish_pct": 86.7,
+      "bearish_pct": 13.3
+    },
+    {
+      "month": "2024-07",
+      "article_count": 50,
+      "bullish_count": 42,
+      "bearish_count": 8,
+      "neutral_count": 0,
+      "avg_sentiment_score": 0.1813,
+      "net_sentiment": "bullish",
+      "bullish_pct": 84.0,
+      "bearish_pct": 16.0
+    },
+    {
+      "month": "2024-08",
+      "article_count": 41,
+      "bullish_count": 36,
+      "bearish_count": 5,
+      "neutral_count": 0,
+      "avg_sentiment_score": 0.1997,
+      "net_sentiment": "bullish",
+      "bullish_pct": 87.8,
+      "bearish_pct": 12.2
+    },
+    {
+      "month": "2024-09",
+      "article_count": 50,
+      "bullish_count": 39,
+      "bearish_count": 9,
+      "neutral_count": 2,
+      "avg_sentiment_score": 0.146,
+      "net_sentiment": "bullish",
+      "bullish_pct": 78.0,
+      "bearish_pct": 18.0
+    },
+    {
+      "month": "2024-10",
+      "article_count": 50,
+      "bullish_count": 42,
+      "bearish_count": 6,
+      "neutral_count": 2,
+      "avg_sentiment_score": 0.2188,
+      "net_sentiment": "bullish",
+      "bullish_pct": 84.0,
+      "bearish_pct": 12.0
+    },
+    {
+      "month": "2024-11",
+      "article_count": 50,
+      "bullish_count": 40,
+      "bearish_count": 9,
+      "neutral_count": 1,
+      "avg_sentiment_score": 0.1344,
+      "net_sentiment": "bullish",
+      "bullish_pct": 80.0,
+      "bearish_pct": 18.0
+    },
+    {
+      "month": "2024-12",
+      "article_count": 50,
+      "bullish_count": 43,
+      "bearish_count": 5,
+      "neutral_count": 2,
+      "avg_sentiment_score": 0.1853,
+      "net_sentiment": "bullish",
+      "bullish_pct": 86.0,
+      "bearish_pct": 10.0
+    },
+    {
+      "month": "2025-01",
+      "article_count": 50,
+      "bullish_count": 41,
+      "bearish_count": 8,
+      "neutral_count": 1,
+      "avg_sentiment_score": 0.1606,
+      "net_sentiment": "bullish",
+      "bullish_pct": 82.0,
+      "bearish_pct": 16.0
+    },
+    {
+      "month": "2025-02",
+      "article_count": 50,
+      "bullish_count": 42,
+      "bearish_count": 6,
+      "neutral_count": 2,
+      "avg_sentiment_score": 0.1873,
+      "net_sentiment": "bullish",
+      "bullish_pct": 84.0,
+      "bearish_pct": 12.0
+    },
+    {
+      "month": "2025-03",
+      "article_count": 50,
+      "bullish_count": 39,
+      "bearish_count": 8,
+      "neutral_count": 3,
+      "avg_sentiment_score": 0.1689,
+      "net_sentiment": "bullish",
+      "bullish_pct": 78.0,
+      "bearish_pct": 16.0
+    },
+    {
+      "month": "2025-04",
+      "article_count": 50,
+      "bullish_count": 45,
+      "bearish_count": 3,
+      "neutral_count": 2,
+      "avg_sentiment_score": 0.2596,
+      "net_sentiment": "bullish",
+      "bullish_pct": 90.0,
+      "bearish_pct": 6.0
+    },
+    {
+      "month": "2025-05",
+      "article_count": 50,
+      "bullish_count": 39,
+      "bearish_count": 9,
+      "neutral_count": 2,
+      "avg_sentiment_score": 0.1665,
+      "net_sentiment": "bullish",
+      "bullish_pct": 78.0,
+      "bearish_pct": 18.0
+    },
+    {
+      "month": "2025-06",
+      "article_count": 50,
+      "bullish_count": 38,
+      "bearish_count": 11,
+      "neutral_count": 1,
+      "avg_sentiment_score": 0.1538,
+      "net_sentiment": "bullish",
+      "bullish_pct": 76.0,
+      "bearish_pct": 22.0
+    },
+    {
+      "month": "2025-07",
+      "article_count": 50,
+      "bullish_count": 42,
+      "bearish_count": 7,
+      "neutral_count": 1,
+      "avg_sentiment_score": 0.1875,
+      "net_sentiment": "bullish",
+      "bullish_pct": 84.0,
+      "bearish_pct": 14.0
+    },
+    {
+      "month": "2025-08",
+      "article_count": 50,
+      "bullish_count": 43,
+      "bearish_count": 6,
+      "neutral_count": 1,
+      "avg_sentiment_score": 0.2228,
+      "net_sentiment": "bullish",
+      "bullish_pct": 86.0,
+      "bearish_pct": 12.0
+    },
+    {
+      "month": "2025-09",
+      "article_count": 50,
+      "bullish_count": 49,
+      "bearish_count": 0,
+      "neutral_count": 1,
+      "avg_sentiment_score": 0.5826,
+      "net_sentiment": "bullish",
+      "bullish_pct": 98.0,
+      "bearish_pct": 0.0
+    },
+    {
+      "month": "2025-10",
+      "article_count": 50,
+      "bullish_count": 42,
+      "bearish_count": 6,
+      "neutral_count": 2,
+      "avg_sentiment_score": 0.2335,
+      "net_sentiment": "bullish",
+      "bullish_pct": 84.0,
+      "bearish_pct": 12.0
+    },
+    {
+      "month": "2025-11",
+      "article_count": 50,
+      "bullish_count": 39,
+      "bearish_count": 5,
+      "neutral_count": 6,
+      "avg_sentiment_score": 0.2079,
+      "net_sentiment": "bullish",
+      "bullish_pct": 78.0,
+      "bearish_pct": 10.0
+    },
+    {
+      "month": "2025-12",
+      "article_count": 50,
+      "bullish_count": 44,
+      "bearish_count": 5,
+      "neutral_count": 1,
+      "avg_sentiment_score": 0.1866,
+      "net_sentiment": "bullish",
+      "bullish_pct": 88.0,
+      "bearish_pct": 10.0
+    },
+    {
+      "month": "2026-01",
+      "article_count": 50,
+      "bullish_count": 41,
+      "bearish_count": 8,
+      "neutral_count": 1,
+      "avg_sentiment_score": 0.1814,
+      "net_sentiment": "bullish",
+      "bullish_pct": 82.0,
+      "bearish_pct": 16.0
+    },
+    {
+      "month": "2026-02",
+      "article_count": 50,
+      "bullish_count": 39,
+      "bearish_count": 5,
+      "neutral_count": 6,
+      "avg_sentiment_score": 0.1658,
+      "net_sentiment": "bullish",
+      "bullish_pct": 78.0,
+      "bearish_pct": 10.0
+    },
+    {
+      "month": "2026-03",
+      "article_count": 50,
+      "bullish_count": 40,
+      "bearish_count": 8,
+      "neutral_count": 2,
+      "avg_sentiment_score": 0.1698,
+      "net_sentiment": "bullish",
+      "bullish_pct": 80.0,
+      "bearish_pct": 16.0
+    },
+    {
+      "month": "2026-04",
+      "article_count": 50,
+      "bullish_count": 47,
+      "bearish_count": 2,
+      "neutral_count": 1,
+      "avg_sentiment_score": 0.3409,
+      "net_sentiment": "bullish",
+      "bullish_pct": 94.0,
+      "bearish_pct": 4.0
+    },
+    {
+      "month": "2026-05",
+      "article_count": 50,
+      "bullish_count": 30,
+      "bearish_count": 17,
+      "neutral_count": 3,
+      "avg_sentiment_score": 0.0785,
+      "net_sentiment": "neutral",
+      "bullish_pct": 60.0,
+      "bearish_pct": 34.0
+    }
+  ]
+}

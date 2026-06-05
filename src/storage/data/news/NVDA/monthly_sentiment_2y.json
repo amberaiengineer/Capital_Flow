@@ -1,0 +1,17 @@
+{
+  "ticker": "NVDA",
+  "years": 2.0,
+  "monthly": [
+    {
+      "month": "2024-07",
+      "article_count": 50,
+      "bullish_count": 44,
+      "bearish_count": 5,
+      "neutral_count": 1,
+      "avg_sentiment_score": 0.2351,
+      "net_sentiment": "bullish",
+      "bullish_pct": 88.0,
+      "bearish_pct": 10.0
+    }
+  ]
+}

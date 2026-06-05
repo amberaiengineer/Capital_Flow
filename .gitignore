@@ -1,0 +1,12 @@
+.venv/
+.venv-test/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+src/storage/output/
+keys.py
+UI/.env.local
+UI/node_modules/
+UI/dist/
+presentation/Captial_Flow_Presentation.mov

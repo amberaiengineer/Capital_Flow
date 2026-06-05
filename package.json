@@ -1,0 +1,10 @@
+{
+  "name": "capital-flow",
+  "private": true,
+  "scripts": {
+    "setup": "uv sync --all-extras",
+    "dev": "node scripts/dev.mjs",
+    "dev:cloud": "node scripts/dev-cloud.mjs",
+    "stop": "node scripts/stop.mjs"
+  }
+}
