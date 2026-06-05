@@ -18,16 +18,11 @@ Full project overview: **[ABOUT.md](ABOUT.md)**
 ## Demo
 
 <p align="center">
-  <a href="https://github.com/amberaiengineer/Capital_Flow/raw/main/presentation/Capital_Flow_Demo.mov">
-    <strong>▶ Watch demo video</strong>
-  </a>
+  <img src="./presentation/demo.gif" alt="Demo" width="472" />
 </p>
 
-<!-- Plays in local Markdown preview (Cursor/VS Code); GitHub README links above instead -->
 <p align="center">
-  <video src="./presentation/Capital_Flow_Demo.mov" width="472" controls>
-    Your browser does not support the video tag.
-  </video>
+  <a href="https://github.com/amberaiengineer/Capital_Flow/raw/main/presentation/Capital_Flow_Demo.mov"><strong>▶ Full demo video (.mov)</strong></a>
 </p>
 
 
