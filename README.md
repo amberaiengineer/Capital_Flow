@@ -8,11 +8,6 @@ Forecast horizon: **13 weeks** (~65 trading days)
 
 Full project overview: **[ABOUT.md](ABOUT.md)**
 
-## Agentic Architecture
-
-<p align="center">
-  <img src="./presentation/pipeline_flow.png" alt="Pipeline flow" width="472" />
-</p>
 
 
 ## Demo
@@ -24,6 +19,15 @@ Full project overview: **[ABOUT.md](ABOUT.md)**
 <p align="center">
   <a href="https://github.com/amberaiengineer/Capital_Flow/raw/main/presentation/Capital_Flow_Demo.mov"><strong>▶ Full demo video (.mov)</strong></a>
 </p>
+
+## Agentic Architecture
+
+<p align="center">
+  <img src="./presentation/pipeline_flow.png" alt="Pipeline flow" width="472" />
+</p>
+
+
+
 
 
 ## Layout
