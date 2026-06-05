@@ -16,8 +16,18 @@ Full project overview: **[ABOUT.md](ABOUT.md)**
 
 
 ## Demo
+
 <p align="center">
-  <video src="./presentation/Captial_Flow_Demo.mov" alt="Demo" width="472" />
+  <a href="https://github.com/amberaiengineer/Capital_Flow/raw/main/presentation/Capital_Flow_Demo.mov">
+    <strong>▶ Watch demo video</strong>
+  </a>
+</p>
+
+<!-- Plays in local Markdown preview (Cursor/VS Code); GitHub README links above instead -->
+<p align="center">
+  <video src="./presentation/Capital_Flow_Demo.mov" width="472" controls>
+    Your browser does not support the video tag.
+  </video>
 </p>
 
 
